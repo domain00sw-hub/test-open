@@ -5,7 +5,7 @@
 
 | 앱 | 버전 | 설치 파일 |
 |---|---|---|
-| 🧺 시장에 가면 (한국어 말놀이 게임) | 0.2.1 | [받기](https://github.com/domain00sw-hub/test-open/raw/main/apk/Sijang-Game.apk) |
+| 🧺 시장에 가면 (한국어 말놀이 게임) | 0.5.25 | [받기](https://github.com/domain00sw-hub/test-open/raw/main/apk/Sijang-Game.apk) |
 | 🎙 음성 머니북 (음성 가계부) | 1.0.247 | [받기](https://github.com/domain00sw-hub/test-open/raw/main/apk/VoiceMoneybook.apk) |
 
 아직 테스트판이에요. 써 보고 불편한 점을 알려 주세요 🙏
